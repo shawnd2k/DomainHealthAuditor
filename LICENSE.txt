@@ -1,0 +1,66 @@
+Domain Health Auditor
+Copyright (c) 2026 Shawn DuRee. All rights reserved.
+
+PROPRIETARY SOFTWARE LICENSE
+
+This software, including its source code, executable files, installers,
+documentation, user interface design, check content and reports (the
+"Software"), is the intellectual property of Shawn DuRee (the "Owner") and is
+protected by copyright law.
+
+1. Use. The Owner grants you a non-exclusive, non-transferable license to
+   install and use the Software only to audit and administer Active Directory
+   domains and Microsoft Entra ID tenants that you own or are explicitly
+   authorized to administer.
+
+2. Restrictions. Without the Owner's prior written permission you may not:
+   (a) copy, modify, translate or create derivative works of the Software;
+   (b) sell, rent, lease, sublicense, publish or otherwise distribute it;
+   (c) reverse engineer, decompile or disassemble it, except where this
+       restriction is prohibited by applicable law;
+   (d) remove or alter any copyright, author or ownership notice.
+
+3. Ownership. The Software is licensed, not sold. The Owner retains all
+   right, title and interest in it, including all intellectual property
+   rights.
+
+4. Lawful and authorized use. You are solely responsible for complying with
+   all laws, policies and agreements that apply to the directories you audit
+   or change. Reading or changing a directory without authorization may be
+   illegal.
+
+5. Changes you make. The Software reads your directory without changing it
+   unless you switch on change mode and confirm each change. You are solely
+   responsible for every change you confirm (for example unlocking, disabling
+   or moving accounts) and for reviewing its effect on users, services and
+   applications before you confirm it. Keep current backups of your directory.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+   Findings and recommendations are guidance, not a guarantee that a
+   directory is secure; checks can miss problems or report false positives.
+
+7. Termination. This license ends automatically if you breach it. On
+   termination you must delete all copies of the Software.
+
+8. License keys. Each license key is issued to one named customer and may not
+   be shared, published or transferred without the Owner's written permission.
+
+THIRD-PARTY COMPONENTS
+The Software's executable and installer contain the following open-source
+components, which remain subject to their own licenses (full texts in
+THIRD-PARTY-NOTICES.txt):
+  - Python runtime and standard library (Python Software Foundation License v2)
+  - Tcl/Tk and the other libraries distributed with the Python runtime, each
+    under its own open-source license
+  - cryptography (Apache License 2.0 / BSD 3-Clause)
+  - cffi (MIT-0) and pycparser (BSD 3-Clause)
+
+MICROSOFT SERVICES AND TRADEMARKS
+The Software uses components of Microsoft Windows (Windows PowerShell and
+Active Directory Service Interfaces) and, if you choose to connect it,
+Microsoft Graph. Those are licensed to you by Microsoft, and their own terms
+apply. Active Directory, Microsoft Entra, Microsoft Graph and Windows are
+trademarks of the Microsoft group of companies. The Software is not
+affiliated with, sponsored or endorsed by Microsoft.
