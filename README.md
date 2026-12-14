@@ -6,6 +6,16 @@ Domain Health Auditor is a Windows tool for IT administrators. It checks Active 
 
 > ⚠️ **Version 1.0.x is a beta (pre-release).** It has been tested against a demonstration directory but not yet across a wide range of production domains. Run it read-only first, check its findings before acting on them, and test any change on a small number of accounts.
 
+## Screenshots
+
+![21 checks ranked by severity, with inactive accounts selected](screenshots/dha-stale-accounts.png)
+*21 best-practice checks ranked by severity. Pick one to see the affected accounts, why it matters and how to fix it.*
+
+![Locked-out accounts with lockout time and bad password count](screenshots/dha-lockouts.png)
+*Locked-out accounts read live from the PDC emulator, ready to unlock (after you confirm) in change mode.*
+
+<sub>Screenshots use the built-in fictional demo domain (demo.example) in the 14-day trial.</sub>
+
 ## Download
 
 Get the latest version from **[Releases](../../releases)**:
